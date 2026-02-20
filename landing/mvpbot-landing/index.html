@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MVPBot — AI платформа для запуска стартапов</title>
+  
+  <meta name="description" content="MVP за 14 дней без хаоса и лишних затрат. За 14 дней вы получите стратегию и документацию, готовый MVP.">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  
+  <!-- Styles -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- 1. Header -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">
+        <!-- SVG Logo Placeholder -->
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="32" height="32" rx="8" fill="var(--green-700)"/>
+          <path d="M10 16L15 21L23 11" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>MVPBot</span>
+      </a>
+      
+      <nav class="nav">
+        <a href="#features" class="nav__link">Продукт</a>
+        <a href="#pricing" class="nav__link">Тарифы</a>
+        <a href="#marketplace" class="nav__link">Marketplace</a>
+        <a href="#agents" class="nav__link">Агенты</a>
+        <a href="#footer" class="nav__link">Контакты</a>
+      </nav>
+      
+      <button class="btn btn--primary header__cta" data-micromodal-trigger="modal-lead">Получить план запуска</button>
+      
+      <!-- Mobile menu toggle -->
+      <button class="mobile-menu-toggle" aria-label="Открыть меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- 2. Hero -->
+  <section class="hero glass-panel">
+    <div class="container hero__inner">
+      <div class="hero__content" data-aos="fade-up">
+        <h1 class="hero__title">
+          <span class="gradient-text">MVP за 14 дней</span><br> без хаоса и лишних затрат
+        </h1>
+        <p class="hero__subtitle">
+          За 14 дней вы получите стратегию и документацию, готовый MVP. 9 дней на анализ, 5 дней на разработку.
+        </p>
+        <div class="hero__actions">
+          <button class="btn btn--primary" data-micromodal-trigger="modal-lead">Получить план запуска</button>
+          <a href="#pricing" class="btn btn--secondary">Узнать тарифы</a>
+        </div>
+        <ul class="hero__features-list">
+          <li><span>📈</span> Бизнес-план</li>
+          <li><span>🔍</span> Анализ рынка</li>
+          <li><span>📄</span> Документация MVP</li>
+          <li><span>🚀</span> Go‑to‑market</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Full cycle / Features block -->
+  <section id="features" class="section features">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Полный цикл подготовки MVP</h2>
+        <p class="section-subtitle">Получите все ключевые материалы от идеи рынка до документации для разработки и запуска.</p>
+      </div>
+      
+      <div class="features__grid">
+        <div class="feature-card glass-panel" data-aos="fade-up" data-aos-delay="100">
+          <div class="feature-card__icon">💡</div>
+          <h3 class="feature-card__title">Проработка идеи</h3>
+          <p class="feature-card__text">Анализ рынка и проверка гипотез</p>
+        </div>
+        <div class="feature-card glass-panel" data-aos="fade-up" data-aos-delay="200">
+          <div class="feature-card__icon">👥</div>
+          <h3 class="feature-card__title">Анализ аудитории</h3>
+          <p class="feature-card__text">Портреты пользователей и сегменты</p>
+        </div>
+        <div class="feature-card glass-panel" data-aos="fade-up" data-aos-delay="300">
+          <div class="feature-card__icon">📈</div>
+          <h3 class="feature-card__title">Бизнес-план</h3>
+          <p class="feature-card__text">Монетизация и unit-экономика</p>
+        </div>
+        <div class="feature-card glass-panel" data-aos="fade-up" data-aos-delay="400">
+          <div class="feature-card__icon">🎯</div>
+          <h3 class="feature-card__title">План действий</h3>
+          <p class="feature-card__text">Go-to-market и каналы привлечения</p>
+        </div>
+        <div class="feature-card glass-panel" data-aos="fade-up" data-aos-delay="500">
+          <div class="feature-card__icon">📄</div>
+          <h3 class="feature-card__title">MVP‑документация</h3>
+          <p class="feature-card__text">User-flows, фичи, архитектура</p>
+        </div>
+        <div class="feature-card glass-panel" data-aos="fade-up" data-aos-delay="600">
+          <div class="feature-card__icon">🚀</div>
+          <h3 class="feature-card__title">Реализация</h3>
+          <p class="feature-card__text">Разработка, QA, релиз продукта</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. 14-day Timeline -->
+  <section class="section timeline-section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">График от идеи до первых пользователей за 14 дней</h2>
+        <p class="section-subtitle">9 дней на стратегию и документацию, 5 дней на разработку MVP</p>
+      </div>
+      
+      <div class="timeline">
+        <div class="timeline__item" data-aos="fade-right">
+          <div class="timeline__marker">1-3</div>
+          <div class="timeline__content glass-panel">
+            <h3 class="timeline__title">Дни 1–3: Идеи — Рынок</h3>
+            <p>Проверяем спрос, конкуренты, формируем сильное позиционирование, анализ рынка, портрет аудитории, ценность продукта.</p>
+          </div>
+        </div>
+        <div class="timeline__item" data-aos="fade-left">
+          <div class="timeline__marker">4-6</div>
+          <div class="timeline__content glass-panel">
+            <h3 class="timeline__title">Дни 4–6: Архитектура MVP</h3>
+            <p>Определяем ядро продукта, фичи, ключевые сценарии, юзерфлоу, функциональные требования, структура данных.</p>
+          </div>
+        </div>
+        <div class="timeline__item" data-aos="fade-right">
+          <div class="timeline__marker">7-9</div>
+          <div class="timeline__content glass-panel">
+            <h3 class="timeline__title">Дни 7–9: Бизнес‑запуск</h3>
+            <p>Составляем экономику, каналы привлечения, стратегии роста.</p>
+          </div>
+        </div>
+        <div class="timeline__item" data-aos="fade-left">
+          <div class="timeline__marker">10-14</div>
+          <div class="timeline__content glass-panel">
+            <h3 class="timeline__title">Дни 10–14: Создание MVP</h3>
+            <p>Вайп-кодинг MVP, QA, feedback, подготовка релиза.</p>
+          </div>
+        </div>
+        <div class="timeline__item" data-aos="zoom-in">
+          <div class="timeline__marker finish">🚀</div>
+          <div class="timeline__content glass-panel">
+            <h3 class="timeline__title">Финал (после 14 дней)</h3>
+            <p>Релиз: первые пользователи, маркетинг, PR, онбординг.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Promo / Reassurance block -->
+  <section class="section promo">
+    <div class="promo__bg-glow"></div>
+    <div class="container">
+      <div class="promo__inner glass-panel-accent" data-aos="zoom-in">
+        <h2 class="promo__title">
+          <span class="gradient-text">AI‑платформа</span> для запуска стартапов — <br>
+          Ваш MVP готов через 14 дней
+        </h2>
+        <div class="promo__actions" data-aos="fade-up" data-aos-delay="200">
+          <button class="btn btn--primary btn--large" data-micromodal-trigger="modal-lead">Начать запуск сейчас</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Pricing -->
+  <section id="pricing" class="section pricing">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Тарифы</h2>
+      </div>
+      
+      <div class="pricing__grid">
+        <!-- Basic -->
+        <div class="pricing-card glass-panel" data-aos="fade-up" data-aos-delay="100">
+          <h3 class="pricing-card__title">Базовый</h3>
+          <div class="pricing-card__price">2 999 ₽<span>/мес</span></div>
+          <ul class="pricing-card__features">
+            <li><span class="feat-icon">🎯</span> 1 проект в месяц</li>
+            <li><span class="feat-icon">⚡</span> Быстрый анализ идеи</li>
+            <li><span class="feat-icon">📅</span> План запуска за 14 дней</li>
+            <li><span class="feat-icon">📥</span> Экспорт в PDF</li>
+            <li><span class="feat-icon">💎</span> 3 000 токенов/мес</li>
+          </ul>
+          <button class="btn btn--outline pricing-card__btn">Купить</button>
+        </div>
+        
+        <!-- Professional (Recommended) -->
+        <div class="pricing-card pricing-card--recommended glass-panel" data-aos="fade-up" data-aos-delay="200">
+          <div class="pricing-card__badge">Популярный</div>
+          <h3 class="pricing-card__title">Профессиональный</h3>
+          <div class="pricing-card__price">9 999 ₽<span>/мес</span></div>
+          <ul class="pricing-card__features">
+            <li><span class="feat-icon">🚀</span> Безлимитные проекты</li>
+            <li><span class="feat-icon">📑</span> Полная MVP‑документация</li>
+            <li><span class="feat-icon">📊</span> Финансовая модель</li>
+            <li><span class="feat-icon">🔍</span> Глубокий анализ рынка</li>
+            <li><span class="feat-icon">🌟</span> Приоритетная поддержка</li>
+            <li><span class="feat-icon">💎</span> 10 000 токенов/мес</li>
+          </ul>
+          <button class="btn btn--primary pricing-card__btn">Купить</button>
+        </div>
+        
+        <!-- Tokens -->
+        <div class="pricing-card glass-panel" data-aos="fade-up" data-aos-delay="300">
+          <h3 class="pricing-card__title">Токены <span>(разовый)</span></h3>
+          <div class="pricing-card__price">990 ₽</div>
+          <div class="pricing-card__label">Токены единовременные — без подписки</div>
+          <p class="pricing-card__note">Гибкое использование, токены без срока действия, доступ к регистрации.</p>
+          <div class="pricing-card__calculation" id="token-calc-display">
+            <!-- Will be populated by JS -->
+          </div>
+          <button class="btn btn--outline pricing-card__btn">Купить токены</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Marketplace of ideas -->
+  <section id="marketplace" class="section marketplace">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Marketplace идей</h2>
+        <p class="section-subtitle">Готовые идеи с первичной валидацией — купите и получите стартовый пакет</p>
+      </div>
+      
+      <div class="marketplace__grid">
+        <div class="market-card glass-panel" data-aos="fade-up" data-aos-delay="100">
+          <div class="market-card__icon">🌿</div>
+          <h3 class="market-card__title">EcoShop AI</h3>
+          <p class="market-card__desc">Маркетплейс для локальных экологичных товаров с AI‑рекомендациями.</p>
+          <div class="market-card__deliverables">Deliverables: one‑pager, TAM, конкурентный анализ.</div>
+          <div class="market-card__footer">
+            <span class="market-card__price">15 000 ₽</span>
+            <button class="btn btn--text">Подробнее</button>
+          </div>
+        </div>
+
+        <div class="market-card glass-panel" data-aos="fade-up" data-aos-delay="200">
+          <div class="market-card__icon">🏪</div>
+          <h3 class="market-card__title">AutoMVP Store</h3>
+          <p class="market-card__desc">Генератор лендингов и MVP для локального бизнеса (шаблоны + интеграции).</p>
+          <div class="market-card__deliverables">Deliverables: продуктовая идея, минимальный фреймворк, план монетизации.</div>
+          <div class="market-card__footer">
+            <span class="market-card__price">10 000 ₽</span>
+            <button class="btn btn--text">Подробнее</button>
+          </div>
+        </div>
+
+        <div class="market-card glass-panel" data-aos="fade-up" data-aos-delay="300">
+          <div class="market-card__icon">🧬</div>
+          <h3 class="market-card__title">HealthFace AI</h3>
+          <p class="market-card__desc">Сервис персонализированных планов здоровья с ИИ‑ассистентом.</p>
+          <div class="market-card__deliverables">Deliverables: краткая документация, целевая аудитория, оценка рынка.</div>
+          <div class="market-card__footer">
+            <span class="market-card__price">12 500 ₽</span>
+            <button class="btn btn--text">Подробнее</button>
+          </div>
+        </div>
+      </div>
+      
+      <div class="marketplace__actions">
+        <button class="btn btn--outline">Открыть Marketplace</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. Benefits / Why MVPBot -->
+  <section class="section benefits">
+    <div class="container">
+      <div class="benefits__inner glass-panel">
+        <div class="benefits__content">
+          <h2 class="section-title">Почему MVPBot</h2>
+          <ul class="benefits__list">
+            <li data-aos="fade-up" data-aos-delay="100">
+              <span class="check">📊</span>
+              <span class="benefit-text">Глубокий анализ рынка и конкурентов</span>
+            </li>
+            <li data-aos="fade-up" data-aos-delay="200">
+              <span class="check">🧪</span>
+              <span class="benefit-text">Валидация идеи и реального спроса</span>
+            </li>
+            <li data-aos="fade-up" data-aos-delay="300">
+              <span class="check">📂</span>
+              <span class="benefit-text">Готовые артефакты (PRD, Flow, Financials)</span>
+            </li>
+            <li data-aos="fade-up" data-aos-delay="400">
+              <span class="check">⏱️</span>
+              <span class="benefit-text">Быстрый запуск — от идеи до релиза за 14 дней</span>
+            </li>
+          </ul>
+        </div>
+        <div class="benefits__visual">
+          <!-- Abstract representation of success -->
+          <div class="glow-ring"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. Agents (roles) -->
+  <section id="agents" class="section agents">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Агенты</h2>
+        <p class="section-subtitle">Наши AI агенты решают задачи как полноценная команда</p>
+      </div>
+      
+      <div class="agents__grid">
+        <div class="agent-card glass-panel" data-aos="fade-up" data-aos-delay="100">
+          <div class="agent-card__icon">🏛️</div>
+          <h3 class="agent-card__title">Продукт‑архитектор</h3>
+          <p class="agent-card__desc">Определяет ядро, API, стек. Выход: PRD, ER‑diagram.</p>
+        </div>
+        <div class="agent-card glass-panel" data-aos="fade-up" data-aos-delay="200">
+          <div class="agent-card__icon">📊</div>
+          <h3 class="agent-card__title">Маркет‑аналитик</h3>
+          <p class="agent-card__desc">Изучает рынок, сегменты, каналы. Выход: TAM, конкурентный анализ.</p>
+        </div>
+        <div class="agent-card glass-panel" data-aos="fade-up" data-aos-delay="300">
+          <div class="agent-card__icon">📢</div>
+          <h3 class="agent-card__title">Маркетинг‑специалист</h3>
+          <p class="agent-card__desc">Стратегии продвижения, первые каналы. Выход: launch plan, KPI.</p>
+        </div>
+        <div class="agent-card glass-panel" data-aos="fade-up" data-aos-delay="400">
+          <div class="agent-card__icon">🎨</div>
+          <h3 class="agent-card__title">UX/Product Designer</h3>
+          <p class="agent-card__desc">Прототипы, user‑flows. Выход: Figma prototype.</p>
+        </div>
+        <div class="agent-card glass-panel" data-aos="fade-up" data-aos-delay="500">
+          <div class="agent-card__icon">✨</div>
+          <h3 class="agent-card__title">UI Designer</h3>
+          <p class="agent-card__desc">Визуальная система, assets. Выход: UI‑kit.</p>
+        </div>
+        <div class="agent-card glass-panel" data-aos="fade-up" data-aos-delay="600">
+          <div class="agent-card__icon">💰</div>
+          <h3 class="agent-card__title">Финансовый advisor</h3>
+          <p class="agent-card__desc">Финмодель, unit economics. Выход: P&L, прогноз.</p>
+        </div>
+      </div>
+
+      <!-- Agent Custom CTA Banner -->
+      <div class="agent-banner glass-panel-accent" data-aos="zoom-in">
+        <div class="agent-banner__content">
+          <div class="agent-banner__icon">🤖</div>
+          <div class="agent-banner__text">
+            <h3 class="agent-banner__title">Нужен кастомный агент под специфическую задачу?</h3>
+            <p class="agent-banner__desc">Мы спроектируем и обучим AI‑агента специально под ваши бизнес-процессы, интеграции и данные.</p>
+          </div>
+        </div>
+        <button class="btn btn--primary btn--large" data-micromodal-trigger="modal-lead">Обсудить разработку</button>
+      </div>
+    </div>
+  </section>
+  
+  <!-- 11. Turnkey Development -->
+  <section class="section turnkey">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Разработка под ключ</h2>
+        <p class="section-subtitle">Мы превращаем вашу документацию из MVP в высокотехнологичный продукт с использованием передового стека.</p>
+      </div>
+
+      <div class="turnkey__grid">
+        <div class="turnkey-card glass-panel" data-aos="fade-up" data-aos-delay="100">
+          <div class="turnkey-card__icon">🌐</div>
+          <h3 class="turnkey-card__title">SaaS Web‑platform</h3>
+          <p class="turnkey-card__desc">Масштабируемые облачные решения, личные кабинеты и сложные панели управления (React/Next.js).</p>
+        </div>
+
+        <div class="turnkey-card glass-panel" data-aos="fade-up" data-aos-delay="200">
+          <div class="turnkey-card__icon">📱</div>
+          <h3 class="turnkey-card__title">Mobile‑first (Flutter)</h3>
+          <p class="turnkey-card__desc">Кроссплатформенные мобильные приложения с нативной производительностью для iOS и Android.</p>
+        </div>
+
+        <div class="turnkey-card glass-panel" data-aos="fade-up" data-aos-delay="300">
+          <div class="turnkey-card__icon">🤖</div>
+          <h3 class="turnkey-card__title">Telegram Ecosystem</h3>
+          <p class="turnkey-card__desc">Продвинутые боты, Mini Apps (TWA) и автоматизация внутри самого популярного мессенджера.</p>
+        </div>
+
+        <div class="turnkey-card glass-panel" data-aos="fade-up" data-aos-delay="400">
+          <div class="turnkey-card__icon">🧠</div>
+          <h3 class="turnkey-card__title">AI Engineering</h3>
+          <p class="turnkey-card__desc">Интеграция нейросетей в бизнес-процессы: обработка данных, предсказания и генерация контента.</p>
+        </div>
+
+        <div class="turnkey-card glass-panel" data-aos="fade-up" data-aos-delay="500">
+          <div class="turnkey-card__icon">💬</div>
+          <h3 class="turnkey-card__title">Custom LLM Agents</h3>
+          <p class="turnkey-card__desc">Создание умных агентов на базе GPT-4/Claude, обученных на ваших данных для поддержки или продаж.</p>
+        </div>
+
+        <div class="turnkey-card turnkey-card--cta glass-panel-accent" data-aos="fade-up" data-aos-delay="600">
+          <h3 class="turnkey-card__title">Готовы к реализации?</h3>
+          <p class="turnkey-card__desc">Обсудите ваш проект с нашими техлидами и получите оценку сроков.</p>
+          <button class="btn btn--primary" data-micromodal-trigger="modal-lead">Реализовать мой MVP</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. FAQ -->
+  <section class="section faq">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">FAQ</h2>
+      </div>
+      <div class="faq__list">
+        <details class="faq__item glass-panel" data-aos="fade-up">
+          <summary class="faq__question">Как расходуются токены?</summary>
+          <div class="faq__answer">
+            <p>Каждый запрос или генерация потребляет токены. Мелкие операции — 1–10 токенов, генерация полного плана — ~100–500 токенов (пример).</p>
+          </div>
+        </details>
+        
+        <details class="faq__item glass-panel" data-aos="fade-up">
+          <summary class="faq__question">Могу ли я экспортировать документацию?</summary>
+          <div class="faq__answer">
+            <p>Да — PDF / MD / JSON.</p>
+          </div>
+        </details>
+        
+        <details class="faq__item glass-panel" data-aos="fade-up">
+          <summary class="faq__question">Насколько точные результаты?</summary>
+          <div class="faq__answer">
+            <p>Результат зависит от входных данных; платформа даёт рабочие гипотезы и требует human‑in‑the‑loop проверку.</p>
+          </div>
+        </details>
+        
+        <details class="faq__item glass-panel" data-aos="fade-up">
+          <summary class="faq__question">Есть ли бесплатный период?</summary>
+          <div class="faq__answer">
+            <p>Опционально: 7‑дневный trial с 500 токенами.</p>
+          </div>
+        </details>
+      </div>
+      
+      <div class="faq__support">
+        <p>Остались вопросы?</p>
+        <a href="mailto:hi@mvpbot.ai" class="btn btn--secondary">Свяжитесь с поддержкой</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 12. Footer -->
+  <footer id="footer" class="footer">
+    <div class="container footer__inner">
+      <div class="footer__branding">
+        <div class="logo">
+          <!-- SVG Logo Placeholder small -->
+          <svg width="24" height="24" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="32" height="32" rx="8" fill="var(--green-700)"/>
+            <path d="M10 16L15 21L23 11" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span>MVPBot</span>
+        </div>
+        <p class="footer__copyright">© 2026 MVPBot. Все права защищены.</p>
+      </div>
+      
+      <div class="footer__links">
+        <a href="mailto:hi@mvpbot.ai">hi@mvpbot.ai</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lead Form Modal -->
+  <div class="modal micromodal-slide" id="modal-lead" aria-hidden="true">
+    <div class="modal__overlay" tabindex="-1" data-micromodal-close>
+      <div class="modal__container glass-panel" role="dialog" aria-modal="true" aria-labelledby="modal-lead-title">
+        <header class="modal__header">
+          <h2 class="modal__title" id="modal-lead-title">Оставить заявку</h2>
+          <button class="modal__close" aria-label="Закрыть модальное окно" data-micromodal-close></button>
+        </header>
+        <main class="modal__content" id="modal-lead-content">
+          <form id="lead-form" class="form">
+            <div class="form__group">
+              <label for="name" class="form__label">Имя</label>
+              <input type="text" id="name" name="name" class="form__input" required>
+            </div>
+            
+            <div class="form__group">
+              <label for="email" class="form__label">Email</label>
+              <input type="email" id="email" name="email" class="form__input" required>
+            </div>
+            
+            <div class="form__group">
+              <label for="idea" class="form__label">Краткое описание идеи</label>
+              <textarea id="idea" name="idea" class="form__input" rows="4" required></textarea>
+            </div>
+            
+            <div class="form__checkbox-group">
+              <input type="checkbox" id="consent" name="consent" class="form__checkbox" required>
+              <label for="consent" class="form__checkbox-label">Согласие на обработку персональных данных</label>
+            </div>
+            
+            <button type="submit" class="btn btn--primary form__submit">Отправить</button>
+          </form>
+          
+          <div id="form-success" class="form__success hidden">
+            <div class="success-icon">✓</div>
+            <p>Спасибо! Мы подготовим ваш план запуска и свяжемся с вами.</p>
+            <button class="btn btn--outline" data-micromodal-close>Закрыть</button>
+          </div>
+        </main>
+      </div>
+    </div>
+  </div>
+
+  <!-- External Libraries (CDN) -->
+  <!-- Lenis Smooth Scroll -->
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <!-- AOS Animation -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <!-- MicroModal -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/micromodal/0.4.10/micromodal.min.js"></script>
+  <!-- Lottie -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js"></script>
+
+  <!-- Internal Scripts (Modules) -->
+  <script type="module" src="js/main.js"></script>
+
+</body>
+</html>
